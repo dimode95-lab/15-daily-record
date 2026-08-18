@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Record</string>
+    <string name="widget_description">오늘 챙길 일을 보여주고, 눌러서 바로 체크합니다</string>
+</resources>
